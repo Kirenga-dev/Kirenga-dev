@@ -26,7 +26,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Kirenga-dev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kirenga-dev&layout=compact&theme=transparent&hide_border=true" height="165" />
 </p>
----
+
 
 ## 🌐 Connect With Me
 
